@@ -1,73 +1,48 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CineVerse — Movie & TV Reviews</title>
-  <link rel="stylesheet" href="styles.css">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <meta name="description" content="Discover movies & TV shows. Read reviews, filter by genre, and rate your favorites.">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineVerse - Movie Collection</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="container header-inner">
-      <div class="brand">
-        <span class="logo">🎬</span>
-        <h1>CineVerse</h1>
-      </div>
-      <nav class="nav">
-        <a href="#top-rated">Top Rated</a>
-        <a href="#latest">Latest</a>
-        <a href="#about">About</a>
-      </nav>
-    </div>
-  </header>
+    <header>
+        <div class="container">
+            <h1>CineVerse</h1>
+            <p>Discover Amazing Movies</p>
+        </div>
+    </header>
 
-  <main class="container">
-    <section class="controls" aria-label="Search and filters">
-      <div class="control-row">
-        <input id="searchInput" type="search" placeholder="Search movies & shows…" aria-label="Search" />
-        <select id="genreSelect" aria-label="Filter by genre">
-          <option value="all">All genres</option>
-        </select>
-        <select id="sortSelect" aria-label="Sort results">
-          <option value="rating-desc">Rating: High to Low</option>
-          <option value="rating-asc">Rating: Low to High</option>
-          <option value="year-desc">Year: New to Old</option>
-          <option value="year-asc">Year: Old to New</option>
-          <option value="title-asc">Title: A → Z</option>
-          <option value="title-desc">Title: Z → A</option>
-        </select>
-      </div>
-      <div class="control-row chips" id="quickFilters" aria-label="Quick filters">
-        <button class="chip" data-filter="type:movie">Movies</button>
-        <button class="chip" data-filter="type:tv">TV</button>
-        <button class="chip" data-filter="rating:8+">8.0+</button>
-        <button class="chip" data-filter="year:2020s">2020s</button>
-        <button class="chip" data-filter="clear">Clear</button>
-      </div>
-    </section>
+    <main class="container">
+        <section class="filter-section">
+            <h2>Filter by Genre</h2>
+            <div class="genre-filters">
+                <button class="genre-btn active" data-genre="all">All</button>
+                <button class="genre-btn" data-genre="Action">Action</button>
+                <button class="genre-btn" data-genre="Drama">Drama</button>
+                <button class="genre-btn" data-genre="Sci-Fi">Sci-Fi</button>
+                <button class="genre-btn" data-genre="Comedy">Comedy</button>
+                <button class="genre-btn" data-genre="Thriller">Thriller</button>
+                <button class="genre-btn" data-genre="Romance">Romance</button>
+                <button class="genre-btn" data-genre="Adventure">Adventure</button>
+            </div>
+        </section>
 
-    <section id="results" aria-live="polite">
-      <div id="cards" class="grid"></div>
-      <div id="emptyState" class="empty hidden">No results. Try a different search or filter.</div>
-    </section>
+        <section class="movies-section">
+            <h2>Movies</h2>
+            <div class="movies-grid" id="moviesGrid">
+                <div class="loading">Loading movies...</div>
+            </div>
+        </section>
+    </main>
 
-    <section id="about" class="about">
-      <h2>About</h2>
-      <p>CineVerse is a simple static site for browsing and rating movies and TV shows. Data is local and saved to your browser only.</p>
-    </section>
-  </main>
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 CineVerse. All rights reserved.</p>
+        </div>
+    </footer>
 
-  <footer class="site-footer">
-    <div class="container">
-      <p>Built with ❤️ for film lovers. No tracking, no ads.</p>
-    </div>
-  </footer>
-  <script src="movies.js" defer></script>
-  <script src="script.js" defer></script>
+    <script src="script.js"></script>
 </body>
 </html>
-

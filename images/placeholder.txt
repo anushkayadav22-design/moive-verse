@@ -1,0 +1,15 @@
+PLACEHOLDER IMAGE INSTRUCTIONS
+================================
+
+To create a placeholder image for missing movie posters:
+
+1. Create a 300x450 pixel image (movie poster aspect ratio)
+2. Use a gradient background (blue to purple recommended)
+3. Add text "Poster Not Available" or similar
+4. Save as placeholder.jpg in this folder
+
+Alternative: Use online placeholder services like:
+- https://via.placeholder.com/300x450
+- https://picsum.photos/300/450
+
+Or use the placeholder.html file in this folder to generate one.
