@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CineVerse — Movie & TV Reviews</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <meta name="description" content="Discover movies & TV shows. Read reviews, filter by genre, and rate your favorites.">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="logo">🎬</span>
+        <h1>CineVerse</h1>
+      </div>
+      <nav class="nav">
+        <a href="#top-rated">Top Rated</a>
+        <a href="#latest">Latest</a>
+        <a href="#about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="controls" aria-label="Search and filters">
+      <div class="control-row">
+        <input id="searchInput" type="search" placeholder="Search movies & shows…" aria-label="Search" />
+        <select id="genreSelect" aria-label="Filter by genre">
+          <option value="all">All genres</option>
+        </select>
+        <select id="sortSelect" aria-label="Sort results">
+          <option value="rating-desc">Rating: High to Low</option>
+          <option value="rating-asc">Rating: Low to High</option>
+          <option value="year-desc">Year: New to Old</option>
+          <option value="year-asc">Year: Old to New</option>
+          <option value="title-asc">Title: A → Z</option>
+          <option value="title-desc">Title: Z → A</option>
+        </select>
+      </div>
+      <div class="control-row chips" id="quickFilters" aria-label="Quick filters">
+        <button class="chip" data-filter="type:movie">Movies</button>
+        <button class="chip" data-filter="type:tv">TV</button>
+        <button class="chip" data-filter="rating:8+">8.0+</button>
+        <button class="chip" data-filter="year:2020s">2020s</button>
+        <button class="chip" data-filter="clear">Clear</button>
+      </div>
+    </section>
+
+    <section id="results" aria-live="polite">
+      <div id="cards" class="grid"></div>
+      <div id="emptyState" class="empty hidden">No results. Try a different search or filter.</div>
+    </section>
+
+    <section id="about" class="about">
+      <h2>About</h2>
+      <p>CineVerse is a simple static site for browsing and rating movies and TV shows. Data is local and saved to your browser only.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Built with ❤️ for film lovers. No tracking, no ads.</p>
+    </div>
+  </footer>
+  <script src="movies.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
+
